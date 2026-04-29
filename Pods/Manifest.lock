@@ -1,0 +1,21 @@
+PODS:
+  - advista (1.4.3):
+    - OpenSSL-Universal (~> 1.1)
+  - OpenSSL-Universal (1.1.2301)
+
+DEPENDENCIES:
+  - advista (~> 1.4.3)
+  - OpenSSL-Universal (~> 1.1)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - advista
+    - OpenSSL-Universal
+
+SPEC CHECKSUMS:
+  advista: 108d20f8da0c34edf0893b8494798cf72dbbd3bd
+  OpenSSL-Universal: ca89c20240633a77c776082ba76b7d90f992bf77
+
+PODFILE CHECKSUM: df392e2ad2bcf77c5e422a1206d42b03410f31d1
+
+COCOAPODS: 1.16.2

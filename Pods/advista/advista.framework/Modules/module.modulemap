@@ -1,0 +1,6 @@
+framework module advista {
+  umbrella header "advista.h"
+  export *
+
+  module * { export * }
+}

@@ -1,0 +1,6 @@
+framework module Pods_AdvistaDemo {
+  umbrella header "Pods-AdvistaDemo-umbrella.h"
+
+  export *
+  module * { export * }
+}
